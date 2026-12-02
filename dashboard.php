@@ -43,6 +43,11 @@ $result = $conn->query("SELECT * FROM menu");
                             </li>
                            
                         </ul>
+                             <form class="d-flex my-2 my-lg-0" action="./excel.php" method="post">
+                        <button class="btn btn-outline-success my-2 my-sm-0" type="submit">
+                            Export To Excel
+                        </button>
+                         </form>
                         
                            <form class="d-flex my-2 my-lg-0" action="logout.php" method="post">
                         <button class="btn btn-outline-success my-2 my-sm-0" type="submit">
