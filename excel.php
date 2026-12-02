@@ -6,7 +6,7 @@ header("content-type:text/csv");
 header("content-disposition:attachment;filename=emp.csv");
 
 $output = fopen('php://output','w');
-fputcsv($output,array('dish_name','category','food_type','price','available_date','descripation'));
+fputcsv($output,array('id','dish_name','category','food_type','price','available_date','descripation'));
 
 $result =$conn->query("select * from menu");
 
